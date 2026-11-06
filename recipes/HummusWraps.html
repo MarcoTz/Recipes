@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+	<head>
+	<title>
+		Hummus Wraps
+	</title>
+	<link rel="stylesheet" href="../main.css"/>
+	<script src="../main.js">
+		
+	</script>
+</head>
+	<body id="body_recipe">
+	<div id="header">
+		<script style="display:none;">
+			
+			var recipes = ["../recipes/ChocolateRolls.html", "../recipes/Gnocchi-ChickenSoup.html", "../recipes/ChickpeaCookieDough.html", "../recipes/BeetrootSalad.html", "../recipes/Schupfnudeln.html", "../recipes/TofuCesarWraps.html", "../recipes/HoisinSauce.html", "../recipes/SpinachPotatoMaultaschen.html", "../recipes/PuffPastryDough.html", "../recipes/BakedTofu.html", "../recipes/Wurstsalat.html", "../recipes/MarbleCake.html", "../recipes/Aioli.html", "../recipes/MangoLassi.html", "../recipes/SesameCucumberSalad.html", "../recipes/PotatoPancake.html", "../recipes/Dashi.html", "../recipes/CurrantCheesecake.html", "../recipes/VeganMeatballs.html", "../recipes/MaultaschenCasserole.html", "../recipes/Ketchup.html", "../recipes/MantouBuns.html", "../recipes/Croquettes.html", "../recipes/Corndogs.html", "../recipes/SweetPotatoWraps.html", "../recipes/GarlicSobaNoodles.html", "../recipes/HollandaiseLyeRolls.html", "../recipes/TonkatsuSauce.html", "../recipes/PastaChips.html", "../recipes/VeganSpaetzle.html", "../recipes/FilledPockets.html", "../recipes/Flatbread.html", "../recipes/BlackBeanWraps.html", "../recipes/PotatoSoup.html", "../recipes/Tempura.html", "../recipes/NuggetGnocchiCasserole.html", "../recipes/HoneyMustardDressing.html", "../recipes/CroquetteCasserole.html", "../recipes/Spaetzle.html", "../recipes/Ciabatta.html", "../recipes/Gnocchi.html", "../recipes/RucolaPastaSalad.html", "../recipes/ColdbrewTea.html", "../recipes/Menmna.html", "../recipes/BakedSalmon.html", "../recipes/EggFriedRice.html", "../recipes/Orzo-ChickpeaSalad.html", "../recipes/PizzaSnails.html", "../recipes/Ravioli.html", "../recipes/Yoghurt-PestoSchupfnudeln.html", "../recipes/TomatoMascarponePasta.html", "../recipes/SourCream.html", "../recipes/Bruschetta.html", "../recipes/Tzatziki.html", "../recipes/HummusWraps.html", "../recipes/Lasagna.html", "../recipes/MacNCheese.html", "../recipes/MushroomGravy.html", "../recipes/BrownieMuffins.html", "../recipes/Strawberry-BananaShake.html", "../recipes/FriedPotatoes.html", "../recipes/SpringrollWrapper.html", "../recipes/VeganCreamedSpinach.html", "../recipes/TeaPunch.html", "../recipes/MelonPan.html", "../recipes/MushroomStrogannoff.html", "../recipes/PotatoKnoedel.html", "../recipes/Baguette.html", "../recipes/DumplingWrappers.html", "../recipes/VeganGyros.html", "../recipes/DanDanMian.html", "../recipes/TofuKatsu.html", "../recipes/FilledPeppers.html", "../recipes/Garlic-YoghurtKebabSauce.html", "../recipes/AvocadoPastaSalad.html", "../recipes/PotatoGratin.html", "../recipes/BroccoliLemonRisotto.html", "../recipes/LyeRolls.html", "../recipes/Crunchwraps.html", "../recipes/NapoleonHats.html", "../recipes/Gingerbread.html", "../recipes/VeganBacon.html", "../recipes/BombayPotatoes.html", "../recipes/EggsSweet-Sour.html", "../recipes/VeganLiverSausage.html", "../recipes/BavarianHotdogs.html", "../recipes/OvenFries.html", "../recipes/Waffles.html", "../recipes/ChiliOil.html", "../recipes/MangoMousse.html", "../recipes/VeganOyakodon.html", "../recipes/Gyoza.html", "../recipes/ButternutSquashPasta.html", "../recipes/VeganKebab.html", "../recipes/PastaSalad.html", "../recipes/CinnamonStars.html", "../recipes/BurgerSauce.html", "../recipes/Pancake.html", "../recipes/MeatSpiceMix.html", "../recipes/TofuBacon.html", "../recipes/EggSalad.html", "../recipes/Hashbrowns.html", "../recipes/TofuEgg.html", "../recipes/MushroomRisotto.html", "../recipes/Brioche.html", "../recipes/PestoBowl.html", "../recipes/FilledMushrooms.html", "../recipes/BurgerBuns.html", "../recipes/Popsicles.html", "../recipes/ChiliSauce.html", "../recipes/SweetPotatoCurry.html", "../recipes/CinnamonRolls.html", "../recipes/CreamyPaprkaSauce.html", "../recipes/LiegeWaffles.html", "../recipes/PotatoBread.html", "../recipes/AlooParatha.html", "../recipes/KebabSpiceMix.html", "../recipes/PaprikaTofuballs.html", "../recipes/KinokoTamagoDonburi.html", "../recipes/YeastBraid.html", "../recipes/Cheesecake.html", "../recipes/AlooGobi.html", "../recipes/Sriracha.html", "../recipes/GingerbreadSpice.html", "../recipes/RootBread.html", "../recipes/Foccacia.html", "../recipes/TofuSticks.html", "../recipes/TofuWraps.html", "../recipes/Spelt-RyeBread.html", "../recipes/CurryRamenwithTofu.html", "../recipes/PotatoCasserole.html", "../recipes/ChiliConCarne.html", "../recipes/MilkRolls.html", "../recipes/JapaneseCheesecake.html", "../recipes/BroccoliPasta.html", "../recipes/Sweet-SourSauce.html", "../recipes/VeganBeefBrothPowder.html", "../recipes/Marmelade.html", "../recipes/FrenchToast.html", "../recipes/FilledPretzels.html", "../recipes/PizzaBuns.html", "../recipes/MayoPotatoSalad.html", "../recipes/Feuerzangenbowle.html", "../recipes/KoreanFriedTofu.html", "../recipes/BLTFlatbread.html", "../recipes/CurryUdon.html", "../recipes/Aburaage.html", "../recipes/SauteedTofu.html", "../recipes/Korokke.html", "../recipes/PeaStew.html", "../recipes/Langos.html", "../recipes/Kaiserschmarrn.html", "../recipes/Naan.html", "../recipes/TeriyakiSauce.html", "../recipes/SausagePockets.html", "../recipes/KimchiFriedRice.html", "../recipes/PizzaDough.html", "../recipes/StrawberryTiramisu.html", "../recipes/ChristmasCookies.html", "../recipes/EggPretzels.html", "../recipes/StrawberryLiquor.html", "../recipes/CherryChocolateCake.html", "../recipes/CurryPaste.html", "../recipes/CreamyKohlrabiandCarrots.html", "../recipes/BlackBeanBurgerPatties.html", "../recipes/BroccoliPesto.html", "../recipes/KoreanCarrotSalad.html", "../recipes/Mexikaner.html", "../recipes/CandiedNuts.html", "../recipes/VeganChickenBrothPowder.html", "../recipes/Goulash.html", "../recipes/LentilStew.html", "../recipes/MaultaschenFishstickBurger.html", "../recipes/GarlicButterPasta.html", "../recipes/RoestiCasserole.html", "../recipes/Spinach-TomatoPasta.html", "../recipes/PestoGnocchi.html", "../recipes/GarlicKnots.html", "../recipes/CarrotSoup.html", "../recipes/BananaNutellaMilkshake.html", "../recipes/Pork-SpinachMaultaschen.html", "../recipes/Croutons.html", "../recipes/DaylanKoefte.html", "../recipes/ChocolateCrossies.html", "../recipes/TortelliniCasserole.html", "../recipes/TomatoRisotto.html", "../recipes/PizzaBombs.html", "../recipes/KyabetsuSalad.html", "../recipes/BigMacSauce.html", "../recipes/Banana-OatCookies.html", "../recipes/LentilLoaf.html", "../recipes/AvjarKebabSauce.html", "../recipes/Baozi.html", "../recipes/CreamyTomatoSoup.html", "../recipes/Knoedels.html", "../recipes/RamenEggs.html", "../recipes/Carbonara.html", "../recipes/AppleSauce.html", "../recipes/BlueberryMuffins.html", "../recipes/Xiaolongbao.html", "../recipes/MisoTare.html", "../recipes/Kimchi.html", "../recipes/VeganDampfnudeln.html", "../recipes/Ginger-PumpkinSoup.html", "../recipes/WhiteBeanSoup.html", "../recipes/SpinachRicottaCanneloni.html", "../recipes/Speculas.html", "../recipes/CreamedSpinach.html", "../recipes/CaesarSaladDressing.html", "../recipes/Millet-PotatoBalls.html", "../recipes/Karaage.html", "../recipes/GeneralTsoChicken.html", "../recipes/PeaPesto.html", "../recipes/AquafabaMayonaise.html", "../recipes/MaultaschenDough.html", "../recipes/CowboyPasta.html", "../recipes/QuarkBread.html", "../recipes/YoghurtSaladDressing.html", "../recipes/Tortillas.html", "../recipes/SpeltSeelen.html", "../recipes/Garlic-ParmesanOrzo.html", "../recipes/EnglishMuffins.html", "../recipes/Shakshuka.html", "../recipes/Marzipan.html", "../recipes/TofuNuggets.html", "../recipes/FilledSpinachGnocci.html", "../recipes/PumpkinLasagna.html", "../recipes/CreamedSavoy.html", "../recipes/BrownieBites.html", "../recipes/Dampfnudeln.html", "../recipes/Sauerkraut.html", "../recipes/KidneyBeanBurgerPatties.html", "../recipes/Bagels.html", "../recipes/SoyGeschnetzeltes.html", "../recipes/PotatoBroccoliCasserole.html", "../recipes/FriedNoodleswithTofuandPeanutSauce.html", "../recipes/VeganKaiserschmarrn.html", "../recipes/DjuvecRice.html", "../recipes/EggplantSalad.html", "../recipes/CheesecakeBrownies.html"];
+			function random_recipe(){
+			    var ind = Math.floor(Math.random()*recipes.length);
+			    let recipe = recipes[ind];
+			    window.location.href = recipe;
+			}
+			
+		</script>
+		<div id="headline">
+			<a href="../index.html">All Recipes</a>
+		</div>
+		<div >
+			<a href="#" onClick="random_recipe()">Random Recipe</a>
+		</div>
+		<div id="tagslink">
+			<a href="../tag_overview.html">Tags</a>
+		</div>
+	</div>
+	<div id="Hummus Wraps" class="level1">
+		<h1 >
+			Hummus Wraps
+		</h1>
+		<div id="ingredients" class="level2">
+			<ul >
+				<li >4
+			
+			tortillas</li>
+				<li >200
+			g
+			hummus</li>
+				<li >1
+			
+			cucumber</li>
+				<li >10
+			
+			cherry tomatoes</li>
+				<li >50
+			g
+			salad</li>
+				<li >200
+			g
+			chicken strips</li>
+				<li >50
+			ml
+			ceasar sauce/ any yoghurt sauce</li>
+			</ul>
+		</div>
+		<div id="steps" class="level2">
+			<ol >
+				<li >Slice cucumber, half cherry tomatoes and slice salad into strips</li>
+				<li >pan-fry chicken strips</li>
+				<li >Spread hummus on the tortillas</li>
+				<li >Add cucumber, tomatoes, salad and chicken strips</li>
+				<li >Cover with sauce then roll up</li>
+			</ol>
+		</div>
+		<div id="notes" class="level2">
+			
+		</div>
+		<div id="tags" class="level2">
+			
+		</div>
+	</div>
+	<div id="recipe_images">
+		
+	</div>
+	<div class="spacer">
+		
+	</div>
+	<div class="hline">
+		
+	</div>
+	<div id="footer">
+		<div id="github_link">
+			<a href="https://github.com/MarcoTz/Recipes">Github</a>
+		</div>
+		<div id="created_date">
+			Created At: 06.11.2026
+		</div>
+		<div id="num_recipes">
+			240 Recipes
+		</div>
+	</div>
+</body></html>
