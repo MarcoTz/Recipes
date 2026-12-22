@@ -1,0 +1,111 @@
+<!doctype html>
+<html>
+	<head>
+	<title>
+		Broccoli Soup
+	</title>
+	<link rel="stylesheet" href="../main.css"/>
+	<script src="../main.js">
+		
+	</script>
+</head>
+	<body id="body_recipe">
+	<div id="header">
+		<script style="display:none;">
+			
+			var recipes = ["../recipes/CurrantCheesecake.html", "../recipes/Gingerbread.html", "../recipes/VeganChickenBrothPowder.html", "../recipes/PotatoBroccoliCasserole.html", "../recipes/BigMacSauce.html", "../recipes/Tempura.html", "../recipes/GarlicSobaNoodles.html", "../recipes/GarlicKnots.html", "../recipes/TofuNuggets.html", "../recipes/Sriracha.html", "../recipes/PeaStew.html", "../recipes/VeganGyros.html", "../recipes/Feuerzangenbowle.html", "../recipes/Sweet-SourSauce.html", "../recipes/Bruschetta.html", "../recipes/Naan.html", "../recipes/StrawberryLiquor.html", "../recipes/OvenFries.html", "../recipes/AvocadoPastaSalad.html", "../recipes/BavarianHotdogs.html", "../recipes/Baozi.html", "../recipes/SpinachPotatoMaultaschen.html", "../recipes/YeastBraid.html", "../recipes/CurryPaste.html", "../recipes/Kimchi.html", "../recipes/AvjarKebabSauce.html", "../recipes/VeganLiverSausage.html", "../recipes/KebabSpiceMix.html", "../recipes/PotatoGratin.html", "../recipes/CowboyPasta.html", "../recipes/VeganBacon.html", "../recipes/FilledPockets.html", "../recipes/CreamyTomatoSoup.html", "../recipes/Menmna.html", "../recipes/LentilLoaf.html", "../recipes/SourCream.html", "../recipes/SpinachRicottaCanneloni.html", "../recipes/FilledPeppers.html", "../recipes/ChickpeaCookieDough.html", "../recipes/BurgerSauce.html", "../recipes/CreamyPaprkaSauce.html", "../recipes/Korokke.html", "../recipes/Gnocchi-ChickenSoup.html", "../recipes/StrawberryTiramisu.html", "../recipes/Garlic-YoghurtKebabSauce.html", "../recipes/CandiedNuts.html", "../recipes/MarbleCake.html", "../recipes/Cocomacrons.html", "../recipes/Waffles.html", "../recipes/Gyoza.html", "../recipes/Brioche.html", "../recipes/TofuKatsu.html", "../recipes/HoneyMustardDressing.html", "../recipes/ChristmasCookies.html", "../recipes/BeetrootSalad.html", "../recipes/RamenEggs.html", "../recipes/SweetPotatoCurry.html", "../recipes/ButternutSquashPasta.html", "../recipes/Goulash.html", "../recipes/ChocolateCrossies.html", "../recipes/BlackBeanBurgerPatties.html", "../recipes/MisoTare.html", "../recipes/Knoedels.html", "../recipes/PastaSalad.html", "../recipes/BroccoliPesto.html", "../recipes/TomatoRisotto.html", "../recipes/SpringrollWrapper.html", "../recipes/HummusWraps.html", "../recipes/MangoLassi.html", "../recipes/TonkatsuSauce.html", "../recipes/PumpkinLasagna.html", "../recipes/Xiaolongbao.html", "../recipes/TomatoMascarponePasta.html", "../recipes/TofuCesarWraps.html", "../recipes/ChiliConCarne.html", "../recipes/LiegeWaffles.html", "../recipes/CreamyKohlrabiandCarrots.html", "../recipes/CroquetteCasserole.html", "../recipes/Dashi.html", "../recipes/DaylanKoefte.html", "../recipes/FriedPotatoes.html", "../recipes/ChocolateRolls.html", "../recipes/MaultaschenCasserole.html", "../recipes/Pork-SpinachMaultaschen.html", "../recipes/FilledSpinachGnocci.html", "../recipes/SausagePockets.html", "../recipes/Crunchwraps.html", "../recipes/CrumbleCookies.html", "../recipes/CheesecakeBrownies.html", "../recipes/BrownieMuffins.html", "../recipes/MushroomStrogannoff.html", "../recipes/SesameCucumberSalad.html", "../recipes/SpeltSeelen.html", "../recipes/HoisinSauce.html", "../recipes/MayoPotatoSalad.html", "../recipes/PizzaBuns.html", "../recipes/TofuSticks.html", "../recipes/Kaiserschmarrn.html", "../recipes/Marmelade.html", "../recipes/VeganSpaetzle.html", "../recipes/TortelliniCasserole.html", "../recipes/QuarkBread.html", "../recipes/CurryRamenwithTofu.html", "../recipes/BakedTofu.html", "../recipes/RootBread.html", "../recipes/Ketchup.html", "../recipes/BombayPotatoes.html", "../recipes/RoestiCasserole.html", "../recipes/PotatoSoup.html", "../recipes/CinnamonStars.html", "../recipes/MelonPan.html", "../recipes/MaultaschenFishstickBurger.html", "../recipes/PeaPesto.html", "../recipes/GarlicButterPasta.html", "../recipes/Banana-OatCookies.html", "../recipes/FriedNoodleswithTofuandPeanutSauce.html", "../recipes/VeganDampfnudeln.html", "../recipes/DanDanMian.html", "../recipes/KinokoTamagoDonburi.html", "../recipes/Ginger-PumpkinSoup.html", "../recipes/Flatbread.html", "../recipes/FilledPretzels.html", "../recipes/BroccoliPasta.html", "../recipes/ColdbrewTea.html", "../recipes/KyabetsuSalad.html", "../recipes/MacNCheese.html", "../recipes/Ciabatta.html", "../recipes/EggFriedRice.html", "../recipes/PotatoCasserole.html", "../recipes/TofuWraps.html", "../recipes/HollandaiseLyeRolls.html", "../recipes/Tzatziki.html", "../recipes/LentilStew.html", "../recipes/TeaPunch.html", "../recipes/Croquettes.html", "../recipes/FilledMushrooms.html", "../recipes/CherryChocolateCake.html", "../recipes/BLTFlatbread.html", "../recipes/AlmostManti.html", "../recipes/PizzaBombs.html", "../recipes/Schupfnudeln.html", "../recipes/CarrotSoup.html", "../recipes/MaultaschenDough.html", "../recipes/Croutons.html", "../recipes/OatCookies.html", "../recipes/CreamedSpinach.html", "../recipes/LyeRolls.html", "../recipes/Corndogs.html", "../recipes/Shakshuka.html", "../recipes/Millet-PotatoBalls.html", "../recipes/GingerbreadSpice.html", "../recipes/EggsSweet-Sour.html", "../recipes/Yoghurt-PestoSchupfnudeln.html", "../recipes/PotatoKnoedel.html", "../recipes/SoyGeschnetzeltes.html", "../recipes/KoreanFriedTofu.html", "../recipes/AquafabaMayonaise.html", "../recipes/PotatoBread.html", "../recipes/BlackBeanWraps.html", "../recipes/DjuvecRice.html", "../recipes/ChiliOil.html", "../recipes/GeneralTsoChicken.html", "../recipes/Strawberry-BananaShake.html", "../recipes/Marzipan.html", "../recipes/NapoleonHats.html", "../recipes/PestoGnocchi.html", "../recipes/VeganKaiserschmarrn.html", "../recipes/KidneyBeanBurgerPatties.html", "../recipes/CurryUdon.html", "../recipes/Garlic-ParmesanOrzo.html", "../recipes/EnglishMuffins.html", "../recipes/VeganMeatballs.html", "../recipes/KimchiFriedRice.html", "../recipes/SweetPotatoWraps.html", "../recipes/Aburaage.html", "../recipes/VeganCreamedSpinach.html", "../recipes/MilkRolls.html", "../recipes/BroccoliLemonRisotto.html", "../recipes/VeganKebab.html", "../recipes/MangoMousse.html", "../recipes/BurgerBuns.html", "../recipes/Pancake.html", "../recipes/Foccacia.html", "../recipes/PizzaSnails.html", "../recipes/MeatSpiceMix.html", "../recipes/PuffPastryDough.html", "../recipes/CaesarSaladDressing.html", "../recipes/SauteedTofu.html", "../recipes/Sauerkraut.html", "../recipes/TofuBacon.html", "../recipes/PestoBowl.html", "../recipes/NuggetGnocchiCasserole.html", "../recipes/AppleSauce.html", "../recipes/Orzo-ChickpeaSalad.html", "../recipes/PastaChips.html", "../recipes/MantouBuns.html", "../recipes/Bagels.html", "../recipes/Langos.html", "../recipes/VeganOyakodon.html", "../recipes/DumplingWrappers.html", "../recipes/MushroomRisotto.html", "../recipes/Dampfnudeln.html", "../recipes/Spinach-TomatoPasta.html", "../recipes/CreamedSavoy.html", "../recipes/Tortillas.html", "../recipes/FrenchToast.html", "../recipes/Mexikaner.html", "../recipes/Ravioli.html", "../recipes/Gnocchi.html", "../recipes/Aioli.html", "../recipes/Carbonara.html", "../recipes/YoghurtSaladDressing.html", "../recipes/KoreanCarrotSalad.html", "../recipes/BrownieBites.html", "../recipes/Baguette.html", "../recipes/Wurstsalat.html", "../recipes/EggPretzels.html", "../recipes/BananaNutellaMilkshake.html", "../recipes/CinnamonRolls.html", "../recipes/Lasagna.html", "../recipes/AlooGobi.html", "../recipes/TofuEgg.html", "../recipes/WhiteBeanSoup.html", "../recipes/PizzaDough.html", "../recipes/MushroomGravy.html", "../recipes/Popsicles.html", "../recipes/EggSalad.html", "../recipes/PaprikaTofuballs.html", "../recipes/VeganBeefBrothPowder.html", "../recipes/BroccoliSoup.html", "../recipes/RucolaPastaSalad.html", "../recipes/SpeculosBalls.html", "../recipes/Cheesecake.html", "../recipes/BlueberryMuffins.html", "../recipes/ChiliSauce.html", "../recipes/TeriyakiSauce.html", "../recipes/BakedSalmon.html", "../recipes/Karaage.html", "../recipes/Spaetzle.html", "../recipes/Speculas.html", "../recipes/EggplantSalad.html", "../recipes/Spelt-RyeBread.html", "../recipes/Hashbrowns.html", "../recipes/AlooParatha.html", "../recipes/JapaneseCheesecake.html", "../recipes/PotatoPancake.html"];
+			function random_recipe(){
+			    var ind = Math.floor(Math.random()*recipes.length);
+			    let recipe = recipes[ind];
+			    window.location.href = recipe;
+			}
+			
+		</script>
+		<div id="headline">
+			<a href="../index.html">All Recipes</a>
+		</div>
+		<div >
+			<a href="#" onClick="random_recipe()">Random Recipe</a>
+		</div>
+		<div id="tagslink">
+			<a href="../tag_overview.html">Tags</a>
+		</div>
+	</div>
+	<div id="Broccoli Soup" class="level1">
+		<h1 >
+			Broccoli Soup
+		</h1>
+		<div id="ingredients" class="level2">
+			<ul >
+				<li >5
+			 Tbsp
+			butter</li>
+				<li >1
+			
+			onion</li>
+				<li >1
+			
+			stalk celery</li>
+				<li >750
+			ml
+			stock</li>
+				<li >800
+			g
+			broccoli</li>
+				<li >3
+			 Tbsp
+			flour</li>
+				<li >500
+			ml
+			milk or cream</li>
+				<li >1
+			 Tbsp
+			pepper</li>
+				<li >1
+			 tsp
+			salt</li>
+			</ul>
+		</div>
+		<div id="steps" class="level2">
+			<ol >
+				<li >dice onion and celery</li>
+				<li >Melt butter in a pot</li>
+				<li >saute onion and celery in butter</li>
+				<li >Add broccoli and broth, bring to a boil</li>
+				<li >Reduce heat and simmer for about 10min</li>
+				<li >Blend</li>
+				<li >Add milk</li>
+			</ol>
+		</div>
+		<div id="notes" class="level2">
+			
+		</div>
+		<div id="tags" class="level2">
+			<h3 >
+				Tags
+			</h3>
+			<a href="../tags/soup.html">soup</a>
+			<a href="../tags/vegetarian.html">vegetarian</a>
+		</div>
+	</div>
+	<div id="recipe_images">
+		
+	</div>
+	<div class="spacer">
+		
+	</div>
+	<div class="hline">
+		
+	</div>
+	<div id="footer">
+		<div id="github_link">
+			<a href="https://github.com/MarcoTz/Recipes">Github</a>
+		</div>
+		<div id="created_date">
+			Created At: 22.12.2026
+		</div>
+		<div id="num_recipes">
+			246 Recipes
+		</div>
+	</div>
+</body></html>
